@@ -2,7 +2,7 @@
 # Keep this filename and the publishing jobs here: PyPI Trusted Publishing
 # identifies release.yml and does not support configuring reusable workflows.
 # Keep event/path selection and lint gating in select-workflows.cjs.
-name: CI
+name: CI entry point
 
 on:
   pull_request:
